@@ -1,0 +1,6 @@
+{
+  "voicebox_url": "http://127.0.0.1:17493",
+  "profile_name": "random",
+  "engine": "qwen_custom_voice",
+  "model_size": "1.7B"
+}
